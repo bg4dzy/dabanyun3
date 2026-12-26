@@ -1,0 +1,1 @@
+kill -s 9 `ps -ef | grep "Xvnc" | awk 'NR == 1 {print($2)}'`
